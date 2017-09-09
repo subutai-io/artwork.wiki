@@ -1,3 +1,8 @@
+**Title of bunch of hints**
+* Place where hints will be placed - "Message"
+
+_Keep order like a here_  
+
 **1. Description of sections** 
 * "Environments" section - "Description"
 * "AppScale" section - "Description" 
