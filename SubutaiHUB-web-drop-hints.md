@@ -13,7 +13,7 @@ _Keep order like a here_
 * "Organizations" section - "Description" 
 * "Users" section - "Description" 
 * Notification button - "Here will be displayed all notifications which will come to you"
-* Chat button - "Here you chat with Hub's users and in themed rooms, as well here you can ask help from our users with **admin** badge and type message in **Help Desk** room"
+* Chat button - "Here you can chat with Hub's users and in themed rooms, as well here you can ask help from our users with **admin** badge and type message in **Help Desk** room"
 * User's profile dropdown - "Here is preview of your profile - you can directly tune your profile settings and choose section of your profile according with your necessity."
 
 **2. Chat**
