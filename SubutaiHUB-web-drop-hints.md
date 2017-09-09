@@ -1,12 +1,12 @@
 **1. Description of sections** 
-* Environments - "Description"
-* AppScale - "Description" 
-* War Room - "Description" 
-* Peers - "Description" 
-* Bazaar - "Description" 
-* Map of Peers - "Description" 
-* Organizations - "Description" 
-* Users - "Description" 
+* "Environments" section - "Description"
+* "AppScale" section - "Description" 
+* "War Room" section - "Description" 
+* "Peers" section - "Description" 
+* "Bazaar" section - "Description" 
+* "Map of Peers" section - "Description" 
+* "Organizations" section - "Description" 
+* "Users" section - "Description" 
 
 **2. Notification, Chat, Profile**
 * Notification button - "Here will be displayed all notifications which will come to you"
@@ -19,18 +19,18 @@
 * Chat settings tab - "Here you can tune the setting of chat"  
  
 **4. User's Profile**  
-* Billing - "Description"
-* Peers - "Description"
-* Domains - "Description"
-* Products - "Description"
-* Key Management - "Description"
-* Invitations - "Description"
-* Kurjun - "Description"
-* Organizations - "Description"
-* GitHub Projects - "Description"
-* Cloud Accounts - "Description"
-* Friends - "Description"
-* Application Logs - "Description"
+* "Billing" section - "Description"
+* "Peers" section - "Description"
+* "Domains" section- "Description"
+* "Products" section - "Description"
+* "Key Management" section - "Description"
+* "Invitations" section - "Description"
+* "Kurjun" section - "Description"
+* "Organizations" section - "Description"
+* "GitHub Projects" section - "Description"
+* "Cloud Accounts" section - "Description"
+* "Friends" section - "Description"
+* "Application Logs" section - "Description"
   
 **5. Peers page**
 * Peers information in the table - "Information of peer, you can view additional
